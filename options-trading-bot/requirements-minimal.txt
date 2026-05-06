@@ -1,0 +1,68 @@
+# Trading System - Minimal Production Dependencies
+# Optimized for fast CI/CD installation (<2 minutes)
+# Last updated: 2025-12-02
+
+# Trading APIs
+alpaca-py==0.43.2
+openai==1.109.1
+
+# Data Processing
+pandas==2.3.3
+numpy>=1.26.4
+yfinance==0.2.66
+alpha-vantage==2.3.1
+
+# Scheduling
+# schedule==1.2.2              # REMOVED: Never imported (Jan 2026)
+
+# Web Scraping & APIs
+requests==2.32.5
+praw==7.8.1
+# feedparser==6.0.12           # REMOVED: Never imported (Jan 2026)
+
+# YouTube Monitoring
+youtube-transcript-api==1.2.3
+
+# Configuration
+python-dotenv==1.2.1
+pydantic-settings==2.12.0
+
+# Market calendars
+holidays==0.88
+
+# Utilities
+python-dateutil==2.9.0.post0
+# pytz==2023.3                 # REMOVED: Never imported (Jan 2026)
+# loguru==0.7.3                # REMOVED: Never imported (Jan 2026)
+anthropic>=0.73.0,<1.0.0  # Aligned with pyproject.toml
+vaderSentiment==3.3.2      # Sentiment scoring for macro/analyst agent
+# cohere - REMOVED: Listed but never imported (Dec 2025)
+# LLM orchestration (kept minimal but required for trading agent)
+# IMPORTANT: These versions are tightly coupled - do not upgrade independently
+# All langchain packages must stay in the 0.3.x series
+langchain==0.3.27
+langchain-core>=0.3.78,<2.0.0  # Range: langchain needs >=0.3.72, anthropic needs >=0.3.78
+langchain-anthropic==0.3.22
+langchain-community==0.3.27  # Must match langchain version (0.3.x series)
+sentence-transformers==3.4.1   # Required for RAG embedder used by trading orchestrator
+
+# Testing (for CI)
+pytest>=7.0.0,<8.0.0
+pytest-timeout>=2.0.0
+
+# REMOVED (unused):
+# streamlit==1.39.0              # Never imported - dashboard not built
+# plotly==5.18.0                 # Never imported - visualization not used
+# selenium==4.15.0               # Never imported - web scraping not implemented
+# beautifulsoup4==4.12.2         # Never imported - HTML parsing not used
+# lxml==4.9.3                    # Never imported - XML parsing not used
+fastapi==0.128.0                # MCP server for component manifest
+uvicorn==0.40.0                 # ASGI server for MCP
+# scikit-learn==1.5.0            # Never imported - ML models not implemented
+# python-crontab==3.0.0          # Never imported - using schedule instead
+
+# RAG Vector Databases (Updated Jan 8, 2026)
+# chromadb>=1.0.0              # REMOVED: Using Vertex AI RAG + local JSON (Jan 2026)
+lancedb>=0.26.0                # RLHF trajectory storage (Jan 2026)
+
+# NOTE: sentence-transformers already included above (line 45)

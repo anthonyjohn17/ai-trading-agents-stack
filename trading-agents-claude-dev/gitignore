@@ -1,0 +1,35 @@
+# Data files (personal - never commit!)
+data/*.json
+data/briefings/
+data/journal/
+data/research/
+data/opinions/
+data/scan-results/
+
+# Keep example templates
+!data/*.example.json
+!data/.gitkeep
+
+# API keys (never commit!)
+config/api-keys.json
+
+# Cache
+*.pyc
+__pycache__/
+.cache/
+
+# Environment
+.env
+.env.local
+
+# OS
+.DS_Store
+Thumbs.db
+
+# IDE
+.idea/
+.vscode/
+*.swp
+
+# Logs
+*.log

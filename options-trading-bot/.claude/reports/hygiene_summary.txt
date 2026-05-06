@@ -1,0 +1,2 @@
+# Hygiene report summary (path sanitized for portability)
+# Full report: see .claude/reports/ for detailed hygiene_report_*.txt artifacts.

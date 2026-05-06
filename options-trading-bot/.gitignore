@@ -1,0 +1,116 @@
+# Environment
+.env
+.env.local
+.env.*.local
+.venv/
+venv/
+.venv/
+.pc-venv/
+env/
+ENV/
+*.pyc
+__pycache__/
+*.py[cod]
+*$py.class
+
+# IDEs
+.vscode/
+.idea/
+*.swp
+
+# Claude Code - allow configuration but ignore state
+.claude/ralph_state.json
+*.swo
+.DS_Store
+
+# Data
+data/*.csv
+data/*.json
+logs/*.log
+population_log*.txt
+
+# Web artifacts (downloaded pages, archives)
+*.mht
+article_*.html
+
+# Cache directories (API responses, health logs, etc.) - ignore recursively
+data/cache/
+**/*.jsonl
+
+# Historical data (can be regenerated, but some may be useful to track)
+# Note: data/historical/ contains CSV files that may be committed for backtesting
+# Uncomment the next line if you want to ignore all historical data:
+# data/historical/
+
+# Docker
+*.pid
+
+# Core dumps (prevent accidental commits from crashes)
+core
+core.*
+*.core
+
+# Secrets
+*_secret*
+*_key*
+api_keys.txt
+.github/local-secrets.env
+.secrets
+# Block test files in root (but allow in tests/ directory)
+/test_*.py
+/*_test.py
+
+# Testing
+.pytest_cache/
+.coverage
+htmlcov/
+
+# Distribution
+dist/
+build/
+*.egg-info/
+
+# Persistent State Management
+# Allow system state to be committed for cross-machine continuity
+!data/.gitkeep
+!data/system_state.json
+!data/tier2_watchlist.json
+!data/watchlist_4ms_small_capital.json
+!data/performance_log.json
+!data/trades_*.json
+!data/heartbeat.json
+data/google_sheets_credentials.json
+
+# Local CI/CD
+.pc-venv/
+.actrc
+.mypy_cache/
+.ruff_cache/
+.pre-commit-config.yaml.save
+worktrees/
+trading_worktrees/
+GEMINI.md
+
+# High-churn agent state and generated artifacts
+data/agent_context/
+data/options_signals/
+data/trading_plans/
+data/evaluations/
+data/sentiment/news_*.json
+
+# Runtime artifacts and logs
+*.db
+manual_run*.txt
+failed_log.txt
+reports/*.txt
+data/audit_trail/
+data/sentiment/
+data/bronze/
+data/silver/
+data/gold/
+wiki/
+data/feedback/
+data/backups/
+data/lancedb_feedback/
+data/chroma/
+data/chroma_db/

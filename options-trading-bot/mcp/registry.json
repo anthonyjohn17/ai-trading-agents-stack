@@ -1,0 +1,73 @@
+{
+  "generated_at": "2025-12-30T00:00:00Z",
+  "servers": [
+    {
+      "id": "trade-agent",
+      "display_name": "Trade Agent MCP Server",
+      "module": "mcp.servers.trade_agent",
+      "tools": {
+        "place_equity_order": "place_equity_order",
+        "get_positions": "get_positions",
+        "get_account_overview": "get_account_overview",
+        "cancel_order": "cancel_order"
+      }
+    },
+    {
+      "id": "mcp-trader",
+      "display_name": "MCP Trader Analytics",
+      "module": "mcp.servers.mcp_trader",
+      "tools": {
+        "analyze_stock": "analyze_stock",
+        "relative_strength": "relative_strength",
+        "position_size": "position_size"
+      }
+    },
+    {
+      "id": "options-order-flow",
+      "display_name": "Options Order Flow",
+      "module": "mcp.servers.options_order_flow",
+      "tools": {
+        "live_summary": "live_summary",
+        "unusual_activity": "unusual_activity",
+        "flow_snapshot": "flow_snapshot"
+      }
+    },
+    {
+      "id": "gmail",
+      "display_name": "Gmail Integration",
+      "module": "mcp.servers.gmail",
+      "tools": {
+        "monitor_emails": "monitor_emails",
+        "send_email": "send_email",
+        "process_attachment": "process_attachment"
+      }
+    },
+    {
+      "id": "slack",
+      "display_name": "Slack Integration",
+      "module": "mcp.servers.slack",
+      "tools": {
+        "send_message": "send_message",
+        "send_formatted_message": "send_formatted_message",
+        "send_dm": "send_dm"
+      }
+    },
+    {
+      "id": "bogleheads-learner",
+      "display_name": "Bogleheads Forum Learner",
+      "module": "mcp.servers.bogleheads_server",
+      "tools": {
+        "monitor_bogleheads_forum": "monitor_bogleheads_forum",
+        "get_bogleheads_signal": "get_bogleheads_signal",
+        "analyze_bogleheads_regime": "analyze_bogleheads_regime"
+      }
+    },
+    {
+      "id": "alpaca",
+      "display_name": "Alpaca Official MCP Server",
+      "transport": "http",
+      "endpoint": "http://127.0.0.1:8801",
+      "tools": {}
+    }
+  ]
+}
